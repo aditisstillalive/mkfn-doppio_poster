@@ -33,7 +33,8 @@
   .wrap { position: relative; padding: 52px 72px 0; height: 100%; display: flex; flex-direction: column; }
 
   .top { display: flex; align-items: center; justify-content: space-between; }
-  .logo { width: 290px; height: auto; display: block; margin-left: -28px; }
+  .logo { width: 290px; margin-left: -14px; }
+  .logo svg { display: block; width: 100%; height: auto; }
   .tag {
     font-weight: 700; font-size: 22px; letter-spacing: .02em;
     background: var(--plum); color: var(--cream);
@@ -65,6 +66,7 @@
   .live { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 21px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
   .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 6px rgba(240,102,74,.18); }
   .nobot { font-size: 20px; font-weight: 600; color: var(--ink-soft); }
+  .nobot .ilu { margin-left: 10px; font-size: 16px; font-weight: 600; font-style: italic; color: #A79DB3; border: 1.5px solid var(--line); border-radius: 6px; padding: 1px 8px; }
 
   .line { display: grid; grid-template-columns: 150px 1fr; gap: 6px 18px; padding: 14px 0; border-top: 1px dashed var(--line); }
   .line:first-of-type { border-top: 0; }
@@ -89,7 +91,7 @@
     content: ""; position: absolute; left: 0; top: 4px; width: 24px; height: 24px; border-radius: 7px;
     border: 3px solid var(--peach);
   }
-  .sum li.done::before { background: var(--coral); border-color: var(--coral); }
+  .sum li.note::before { width: 12px; height: 12px; top: 11px; left: 6px; border: 0; border-radius: 50%; background: var(--peach); }
   .sum li b { font-weight: 800; }
   .ask { border-left: 2px solid rgba(243,238,233,.18); padding-left: 28px; }
   .q { font-size: 24px; font-weight: 600; background: rgba(243,238,233,.1); border-radius: 18px 18px 18px 4px; padding: 14px 18px; display: inline-block; }
@@ -113,18 +115,18 @@
   <div class="wrap">
     <div class="top">
       <!-- Official Doppio logo, as given in the brief (unaltered; light background so original colours). -->
-      <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#3B2C56"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+      <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#3B2C56"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text></svg></div>
       <div class="tag">AI note taker</div>
     </div>
 
-    <div class="sticker">which is… aman.</div>
+    <div class="sticker">literally aman.</div>
     <p class="kicker">Buat yang meeting-nya <q>which is</q> semua:</p>
     <h1>Ngomongnya campur,<br><span class="hl">notulennya tetap rapi.</span></h1>
 
     <div class="card">
       <div class="card-head">
         <div class="live"><span class="dot"></span>Transcribing live</div>
-        <div class="nobot">tanpa bot di meeting</div>
+        <div class="nobot">tanpa bot di meeting<span class="ilu">ilustrasi</span></div>
       </div>
       <div class="line">
         <div class="who r">Rara<small>00:41</small></div>
@@ -149,9 +151,9 @@
       <div>
         <h3>Summary &amp; action items</h3>
         <ul>
-          <li class="done">Launch pindah ke Jumat</li>
-          <li><b>Rara:</b> follow up ke finance</li>
-          <li>Budget: belum approved</li>
+          <li class="note">Launch pindah ke Jumat</li>
+          <li class="note">Budget: belum approved</li>
+          <li class="todo"><b>Rara:</b> follow up ke finance</li>
         </ul>
       </div>
       <div class="ask">
@@ -163,7 +165,7 @@
 
     <div class="pills">
       <span class="pill">60+ bahasa, even ganti mid-sentence</span>
-      <span class="pill">Speaker labels</span>
+      <span class="pill">Label pembicara</span>
       <span class="pill">Audio gak disimpan</span>
       <span class="pill solid">Free 2 jam/bulan, no card</span>
     </div>

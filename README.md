@@ -29,10 +29,13 @@ a month, no card).
 
 ## Render
 
+`poster/render.mjs` opens the page in Playwright's Chromium at 1080×1350, waits for the web fonts and writes the PNG:
+
 ```
-chrome --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1080,1350 \
-  --virtual-time-budget=8000 --screenshot=poster/doppio-poster.png file://$PWD/poster/poster.html
+CHROME=~/.cache/ms-playwright/chromium-1223/chrome-linux64/chrome NODE_PATH=<dir with playwright> node poster/render.mjs
 ```
+
+On a desktop session where Chromium stalls at startup, run it with `env -u DISPLAY`.
 
 ## Run
 
