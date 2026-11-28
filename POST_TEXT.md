@@ -3,7 +3,7 @@
 Post from @postduluaja with `poster/doppio-poster.png` attached. Copy everything inside the block, exactly as it is:
 
 ```
-yg tiap meeting selalu kena tugas jadi notulis pasti relate. udah mah ngetik ngebut, bahasanya campur semua, which is pusing wkwkwk. tag temen yg nasibnya sama
+yg tiap meeting selalu kena tugas jadi notulis pasti relate. udah ngetik ngebut, bahasanya campur semua, which is pusing wkwkwk. tag temen yg nasibnya sama
 
 AI note taker in 60+ languages. No bot joins. Try free: heydoppio.com/?ref=makefun @heydoppio
 
